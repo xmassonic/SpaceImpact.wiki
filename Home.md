@@ -1,1 +1,1 @@
-![UML](http://s019.radikal.ru/i606/1504/ca/cd6dedfd68b3.jpg)
+![UML](http://i.piccy.info/i9/012481fb0e8a5953f093f2a29511fc3d/1430152963/226327/902228/UML_GE_SI.jpg)
